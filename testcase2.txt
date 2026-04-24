@@ -1,0 +1,29 @@
+touch index.html
+echo "<html><body><h1>Hello DevOps</h1></body></html>" > index.html
+ls -l index.html
+chmod 777 index.html
+ls -l index.html
+sudo chown www-data:www-data index.html
+ls -l index.html
+chmod 755 index.html
+ls -l index.html
+
+
+output:
+ram@NITRO-1613:~$ touch index.html
+ram@NITRO-1613:~$ echo "<html><body><h1>Hello DevOps</h1></body></html>" > index.html
+ram@NITRO-1613:~$ ls -l index.html
+-rw-r--r-- 1 ram ram 48 Apr 24 08:58 index.html
+ram@NITRO-1613:~$ chmod 777 index.html
+ram@NITRO-1613:~$ ls -l index.html
+-rwxrwxrwx 1 ram ram 48 Apr 24 08:58 index.html
+ram@NITRO-1613:~$ sudo chown www-data:www-data index.html
+[sudo] password for ram:
+ram@NITRO-1613:~$ ls -l index.html
+-rwxrwxrwx 1 www-data www-data 48 Apr 24 08:58 index.html
+ram@NITRO-1613:~$ chmod 755 index.html
+chmod: changing permissions of 'index.html': Operation not permitted
+ram@NITRO-1613:~$ sudo chmod 755 index.html
+ram@NITRO-1613:~$ ls -l index.html
+-rwxr-xr-x 1 www-data www-data 48 Apr 24 08:58 index.html
+ram@NITRO-1613:~$
